@@ -1,4 +1,6 @@
-This is just starting out, so there's not much here yet.  Please add useful stuff here, or in separate pages, as makes sense. :smile:
+This is just starting out, so there's not much here yet.
+
+Please add useful stuff here, or in separate pages, as makes sense. :smile:
 
 ## Environment variables Redash uses
 
